@@ -1,8 +1,8 @@
 {
-    "versionCode":  62357275,
-    "versionName":  "1.8.16",
-    "url":  "https://github.com/rootedfor44/levi-launcher-releases/releases/download/v1.8.16/LeviLauncher-1.8.16-release.apk",
-    "sha256":  "45e5c9bd631f499b94f9e7c9c8530c8ea84b5ee88fcfd82c90e1999abd81defc",
-    "size":  48141313,
-    "notes":  "Levi Launcher 1.8.16\n\n- Settings \u003e Updates has a Download button beside Open release that downloads, verifies and opens the installer directly inside the app, so you never leave the launcher.\n- The UPDATE AVAILABLE details card now sits in the right column above Update automatically, matching the right-side card style.\n- The startup update prompt now runs in the Compose UI and is shown only once per release, even if the app is closed without pressing Later."
+    "versionCode":  62373047,
+    "versionName":  "1.8.17",
+    "url":  "https://github.com/rootedfor44/levi-launcher-releases/releases/download/v1.8.17/LeviLauncher-1.8.17-release.apk",
+    "sha256":  "d410194ab1e5ac43c7bb32932006ade46550771cd9db38e415ce42f802154bf9",
+    "size":  48646313,
+    "notes":  "Levi Launcher 1.8.17\n\n- New in-game Compose UI over Minecraft: top bar, pause menu, Minecraft Settings, Save and Quit, Exit Levi, chat/emotes, HUD editor.\n- External Minecraft update chooser: update a selected existing instance or install as a new instance.\n- Resource Hub fixed and unified: CurseForge release key works, LeviMC timeout fixed, matching LeviMC sidebar/card layout across LeviMC, Discord MC and CurseForge, full details and screenshots restored.\n- Native Mods: deck motion cards, swipe-up delete with confirmation, per-tab style picker, equal card heights, external update popup.\n- Content Manager: wheel cards, imports, delete, Add Server, Global Resources inline with drag ordering, 3D skin previews and Full Preview with 4D/5D detection.\n- Built-in voice chat auto-install, Shizuku automatic execution / Termux setup, invite codes and join room.\n- Persistent resumable downloads with notifications and battery/notification permission prompts.\n- Instance icon chooser (file or preset Spinner), new Welcome sound, instance-icon launch/closing animations with 3-step loading, avatar disk cache, Settings backup/export, faster animations."
 }
