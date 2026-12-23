@@ -1,8 +1,8 @@
 {
-    "versionCode":  62353335,
-    "versionName":  "1.8.15",
-    "url":  "https://github.com/rootedfor44/levi-launcher-releases/releases/download/v1.8.15/LeviLauncher-1.8.15-release.apk",
-    "sha256":  "87db59c472eb036660a5029d0f99fb0e8824a335f2eefc94d50f32d87544a5ca",
-    "size":  48139189,
-    "notes":  "Levi Launcher 1.8.15\n\n- Native mods: swipe a mod card to delete it through the package-aware uninstaller; mod icons load asynchronously from a downscaled cache so Native mods opens without stutter.\n- If a native mod is updated outside Levi, a popup reports the mod name, previous version and new version.\n- Orion UI sounds now cover instance icon selection, download start and download completion alongside click, navigation and option sounds.\n- The top-row profile button loads the signed-in Xbox account avatar instead of showing only an initial.\n- Self-update checks read published releases from this repository, show the real release notes and verify package, version, size, SHA-256 and signing certificate before install."
+    "versionCode":  62357275,
+    "versionName":  "1.8.16",
+    "url":  "https://github.com/rootedfor44/levi-launcher-releases/releases/download/v1.8.16/LeviLauncher-1.8.16-release.apk",
+    "sha256":  "45e5c9bd631f499b94f9e7c9c8530c8ea84b5ee88fcfd82c90e1999abd81defc",
+    "size":  48141313,
+    "notes":  "Levi Launcher 1.8.16\n\n- Settings \u003e Updates has a Download button beside Open release that downloads, verifies and opens the installer directly inside the app, so you never leave the launcher.\n- The UPDATE AVAILABLE details card now sits in the right column above Update automatically, matching the right-side card style.\n- The startup update prompt now runs in the Compose UI and is shown only once per release, even if the app is closed without pressing Later."
 }
