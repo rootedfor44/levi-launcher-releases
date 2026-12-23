@@ -1,0 +1,8 @@
+{
+    "versionCode":  62353335,
+    "versionName":  "1.8.15",
+    "url":  "https://github.com/rootedfor44/levi-launcher-releases/releases/download/v1.8.15/LeviLauncher-1.8.15-release.apk",
+    "sha256":  "87db59c472eb036660a5029d0f99fb0e8824a335f2eefc94d50f32d87544a5ca",
+    "size":  48139189,
+    "notes":  "Levi Launcher 1.8.15\n\n- Native mods: swipe a mod card to delete it through the package-aware uninstaller; mod icons load asynchronously from a downscaled cache so Native mods opens without stutter.\n- If a native mod is updated outside Levi, a popup reports the mod name, previous version and new version.\n- Orion UI sounds now cover instance icon selection, download start and download completion alongside click, navigation and option sounds.\n- The top-row profile button loads the signed-in Xbox account avatar instead of showing only an initial.\n- Self-update checks read published releases from this repository, show the real release notes and verify package, version, size, SHA-256 and signing certificate before install."
+}
